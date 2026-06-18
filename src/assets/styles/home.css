@@ -1,0 +1,96 @@
+:root {
+  --bg-dashboard: #1e293b;
+  --text-primary: #ffffff;
+  --text-muted: #94a3b8;
+  --hover-bg: #334155;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  background-color: #f8fafc;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  width: 260px;
+  padding: 2rem 1.5rem;
+  background-color: var(--bg-dashboard);
+  color: var(--text-primary);
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.dashboardTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 2.5rem;
+  padding-left: 0.5rem;
+  letter-spacing: 0.5px;
+}
+
+.dashboard-icon {
+  width: 24px;
+  height: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+}
+
+.nav {
+  width: 100%;
+}
+
+.nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav li {
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: all 0.2s ease-in-out;
+  text-transform: capitalize;
+}
+
+.nav li:hover {
+  background-color: var(--hover-bg);
+  color: var(--text-primary);
+}
+
+.nav li.active {
+  background-color: #2563eb;
+  color: white;
+}
+
+#content {
+  flex: 1;
+  padding: 2rem;
+}
+
+.main-footer {
+  position: fixed;
+  bottom: 10px;
+  right: 20px;
+  font-size: 0.8rem;
+  color: #64748b;
+}
